@@ -1,0 +1,116 @@
+/* .test{
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    animation-name: motion;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+} 
+
+@keyframes motion{
+    from{
+       background-color: aqua;
+       width: 200px;
+    }
+
+    to{
+        background-color: tomato;
+        width: 400px;
+    }
+} */
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+/* هنا هنقسم الانيميشن بناء على المدة الزمنية بتاعته */
+
+/* @keyframes motion{
+    0%{
+        background-color: aqua;
+    }
+
+    25%{
+        background-color: blue;
+    }
+
+    50%{
+        background-color: brown;
+    }
+
+    100%{
+        background-color: black;
+    }
+} */
+
+
+/* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+/* SlideShow Examble */
+
+/* .test{
+    width: 600px;
+    height: 300px;
+    background-image: url(../images/prod-01.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 40px auto;
+    animation-name: motion;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+
+    animation: motion 4s 2s;
+}
+
+@keyframes motion{
+    0%{
+        background-image: url(../images/prod-01.jpg);
+    }
+
+    50%{
+        background-image: url(../images/prod-02.jpg);
+    }
+
+    100%{
+        background-image: url(../images/prod-03.jpg);
+    }
+}  */
+
+
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+/* .test{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    position: relative;
+    animation: motion 5s infinite;
+}  
+
+@keyframes motion{
+    0%{
+        top: 0;
+        left: 0;
+    }
+
+    25%{
+        top: 0;
+        left: 300px;
+    }
+
+    50%{
+        top: 300px;
+        left: 300px;
+    }
+
+    75%{
+        top: 300px;
+        left: 0;
+    }
+
+    100%{
+        top: 0;
+        left: 0;
+    }
+
+} */
